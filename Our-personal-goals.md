@@ -10,6 +10,8 @@ Experience agile development
 Understand incorporating JavaScript into erb
 Understand the philosophy of skinny controllers. What are they? Should you aim for fat models instead? Or is it possible to have skinny controllers and skinny models and no fat?
 
+https://www.toptal.com/ruby-on-rails/top-10-mistakes-that-rails-programmers-make
+
 ## Colin, Erin
 
 TDD - develop the habit of leading with tests, and understand which things need to be tested and which can be taken as read.
