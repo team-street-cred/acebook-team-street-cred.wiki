@@ -18,4 +18,6 @@ Have a completed product to show for our work
 # Stretch goals
 
 Try out React.js. (Ruby says she has videos that are helpful)
+Ruby's link to helpful videos!
+https://www.youtube.com/watch?v=OxIDLw0M-m0&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG
 
