@@ -1,1 +1,3 @@
-Welcome to the acebook-team-street-cred wiki!
+on heroku do the stuff at this link
+
+https://devcenter.heroku.com/articles/getting-started-with-rails5#migrate-your-database
