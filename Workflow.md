@@ -1,5 +1,5 @@
 Example of a Waffle board in progress - end of Sprint 3 (day 6 of 10).
-[Imgur](https://i.imgur.com/prGFnl3.png)
+(![waffle board](https://i.imgur.com/prGFnl3.png))
 
 https://en.wikipedia.org/wiki/Scrum_(software_development)#Workflow : 
 
