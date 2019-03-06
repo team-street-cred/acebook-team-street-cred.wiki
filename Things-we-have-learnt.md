@@ -1,3 +1,11 @@
+## Wed 6 March
+
+1. We only learn things on Wednesdays.
+
+2. How to stub current_user for a view spec:
+
+    allow(view).to receive(:current_user).and_return(User.first)
+
 ## Wed 27 Feb
 
 1. Opening the devise gem in atom:
