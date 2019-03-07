@@ -1,3 +1,8 @@
+## Thur 7 March
+If you're having trouble starting the server
+https://stackoverflow.com/questions/13410686/postgres-could-not-connect-to-server
+rm /usr/local/var/postgres/postmaster.pid
+
 ## Wed 6 March
 
 1. We only learn things on Wednesdays.
