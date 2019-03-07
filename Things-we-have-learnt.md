@@ -1,7 +1,8 @@
 ## Thur 7 March
-If you're having trouble starting the server
-https://stackoverflow.com/questions/13410686/postgres-could-not-connect-to-server
+If you're having trouble starting the server, type:
 rm /usr/local/var/postgres/postmaster.pid
+
+https://stackoverflow.com/questions/13410686/postgres-could-not-connect-to-server
 
 ## Wed 6 March
 
