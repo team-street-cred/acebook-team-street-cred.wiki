@@ -5,7 +5,7 @@ Example of a Waffle board in progress - end of Sprint 3 (day 6 of 10).
 
 ## Sprint
 
-2 day Sprint in which we start with:
+2 day Sprints which starts with:
 
 ### 1. Planning Session
 
@@ -25,7 +25,7 @@ What do I plan to complete today to contribute to the team meeting our sprint go
 Do I see any impediment that could prevent me or the team from meeting our sprint goal?
 Any impediment (e.g., stumbling block, risk, issue, delayed dependency, assumption proved unfounded)[29] 
 
-### 3. Retro
+### 3. Daily Retro
 
 At the end of the day we have a retro:
 
