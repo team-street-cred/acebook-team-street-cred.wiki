@@ -3,11 +3,11 @@ Example of a Waffle board in progress - end of Sprint 3 (day 6 of 10).
 
 # Our Workflow consists of : 
 
-### Sprint
+## Sprint
 
 2 day Sprint in which we start with:
 
-## 1. Planning Session
+### 1. Planning Session
 
 In the planning session we choose a number of unestimated tickets in the Unestimated column from the Waffle board here:
 https://waffle.io/team-street-cred/acebook-team-street-cred
@@ -17,7 +17,7 @@ If the task is too big, we split it into smaller cards, and estimate those.
 We then decide how many tasks/points the team can reasonably achieve in 2 days and assign tasks for the day to pairs and move these estimated cards into To Do
 
 
-## 2. Daily Standup
+### 2. Daily Standup
 
 All members of the development team typically answer 3 questions:
 What was completed yesterday as a pair that contributed to the team meeting our sprint goal?
@@ -25,7 +25,7 @@ What do I plan to complete today to contribute to the team meeting our sprint go
 Do I see any impediment that could prevent me or the team from meeting our sprint goal?
 Any impediment (e.g., stumbling block, risk, issue, delayed dependency, assumption proved unfounded)[29] 
 
-## 3. Retro
+### 3. Retro
 
 At the end of the day we have a retro:
 
